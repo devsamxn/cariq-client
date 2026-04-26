@@ -1,0 +1,9 @@
+/**
+ * App.css - Application-specific styles
+ * 
+ * This file is reserved for any component-specific styles that cannot be
+ * achieved with Tailwind CSS utility classes. For Phase 1, all styling is
+ * handled through Tailwind utilities in index.css and inline classes.
+ * 
+ * Future phases may add custom component styles here as needed.
+ */

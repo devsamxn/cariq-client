@@ -1,0 +1,29 @@
+export interface VehicleDocument {
+  id: string;
+  make: string;
+  model: string;
+  variant: string;
+  year: number;
+  segment: string;
+  body_type: string;
+  price_on_road_approx: number;
+  fuel_types: string[];
+  transmission_options: string[];
+  seating_capacity: number;
+  boot_space_litres: number;
+  ground_clearance_mm: number;
+  safety_rating_ncap: number;
+  airbags?: number;
+  mileage_kmpl: number;
+  engine_cc: number;
+  power_bhp: number;
+  best_for: string[];
+  features?: string[];
+  pros: string[];
+  cons: string[];
+  avg_monthly_service_cost: number;
+  insurance_first_year_approx: number;
+  fuel_cost_per_km: number;
+  image_url?: string;
+  description: string;
+}
